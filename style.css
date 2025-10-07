@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+
+body {
+    background-color: hsl(30, 54%, 90%);
+    margin: 70px 250px;
+}
+
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px;
+    justify-content: center;
+    font-family: 'Young Serif';
+
+}
+
+.prep_time {
+    background-color: hsl(330, 100%, 98%);
+    padding: 10px;
+
+}
+
+.prep_time h3 {
+    color: hsl(332, 51%, 32%);
+}
+
+
+.ingre h2 {
+    color: hsl(14, 45%, 36%);
+}
+
+.inst h2 {
+    color: hsl(14, 45%, 36%);
+}
+
+.Nutr h2 {
+    color: hsl(14, 45%, 36%);
+}
+
+.strong {
+    color: hsl(14, 45%, 36%);
+}
+
+.ingre li {
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 20px;
+}
+
+.inst li {
+    color: hsl(30, 10%, 34%);
+}
+
+.Nutr p {
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 30px;
+}
+
+.prep_time li {
+    color: hsl(30, 10%, 34%);
+}
+
+.heading p {
+    color: hsl(30, 10%, 34%);
+}
